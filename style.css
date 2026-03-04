@@ -1,0 +1,136 @@
+:root {
+    --primary: #007dc1;
+    --primary-dark: #0061a7;
+    --accent: #54a3f7;
+    --error: #df6262;
+    --bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg-gradient);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+}
+
+.accent {
+    color: var(--primary);
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+}
+
+input[type="number"] {
+    width: 80px;
+    padding: 12px;
+    border: 2px solid #eee;
+    border-radius: 12px;
+    font-size: 16px;
+    text-align: center;
+    transition: border-color 0.3s;
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+.generate-btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 16px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(to bottom, var(--primary) 5%, var(--primary-dark) 100%);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 125, 193, 0.3);
+    text-shadow: 0px 1px 0px #154682; /* */
+    transition: transform 0.1s, box-shadow 0.2s;
+}
+
+.generate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 125, 193, 0.4);
+}
+
+.generate-btn:active {
+    transform: translateY(1px); /* */
+}
+
+.result-section {
+    margin-top: 30px;
+    position: relative;
+}
+
+#password {
+    width: 100%;
+    padding: 15px;
+    background: #f9f9f9;
+    border: 2px dashed #ddd;
+    border-radius: 12px;
+    font-family: 'Courier New', monospace;
+    font-size: 18px;
+    color: var(--primary-dark);
+    text-align: center;
+    font-weight: bold;
+}
+
+.copy-hint {
+    font-size: 11px;
+    color: #aaa;
+    margin-top: 8px;
+}
+
+/* Responsif untuk layar kecil */
+@media screen and (max-width: 480px) {
+    .glass-card {
+        width: 90%; /* */
+        padding: 25px;
+    }
+}
